@@ -1,47 +1,24 @@
-<h1>Hi, I'm Drew! <br/><a href="https://github.com/abarnes285/abarnes285">IT Analyst</a> <a> and </a> <a href="www.linkedin.com/in/drew-howard03-">Cybersecurity Professional</a>
+# Drew Howard
 
-👨‍💻 Cybersecurity Projects:
-## AZ-104 Labs 
-  <a href= "https://github.com/abarnes285/AZ-104-LABS/blob/main/VM%20Deployment%20/README.md">Project 1 - VM Deployment </a> <br/>
-  <a href= "https://github.com/abarnes285/AZ-104-LABS/tree/main/Azure%20Storage%20account%20">Project 2 - Azure Storage Account </a>
-  
-<!--
-- <b>Full Stack Web App (React, NodeJS, Azure, and Machine Learning Components)</b>
-  - [Image Analysis Middleware](https://github.com/joshmadakor1/4chan-Image-Analysis-Middleware-C964) <b><i>(Potentially NSFW)</b></i>
-- <b>PowerShell</b>
-  - [Windows EventLog: Failed RDP Logins Source IP to full GeoData Conversion](https://github.com/joshmadakor1/Sentinel-Lab)
-  - [JWipe (Disk Wiping Utility)](https://github.com/joshmadakor1/Jwipe.PowerShell)
-  - [Active Directory Bulk User Creation](https://github.com/joshmadakor1/AD_PS)
-  - [FIM (File Integrity Monitor)](https://github.com/joshmadakor1/PowerShell-Integrity-FIM)
-- <b>C# (.NET Desktop Applications)</b>
-  - [Ransomware Proof of Concept (Encrypter)](https://github.com/joshmadakor1/EncrypterPOC)
-  - [Ransomware Proof of Concept (Decrypter)](https://github.com/joshmadakor1/DecrypterPOC)
-  - [Keylogger with Email Capability](https://github.com/joshmadakor1/Key-Logger-With-Email)
-- <b>Python</b>
-  - [Package Delivery Application (Datastructures and Algorithms Demo)](https://github.com/joshmadakor1/Package-Delivery-Pathfinding-Algorithm)
--->
+**Infrastructure Engineer** · [LinkedIn](https://www.linkedin.com/in/drew-howard03-)
 
-<h2> 🤳 Connect with me:</h2>
+I manage **Citrix** environments and **Hyper-V** clusters on Windows Server. I’ve rebuilt a Delivery Controller and StoreFront to restore access to published apps and used crash logs to pinpoint a faulty memory slot on a Hyper-V host.
 
-[<img align="left" alt="JoshMadakor | Twitter" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/twitter.svg" />][twitter]
-[<img align="left" alt="JoshMadakor | LinkedIn" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/linkedin.svg" />][linkedin]
-[<img align="left" alt="JoshMadakor | Instagram" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/instagram.svg" />][instagram]
+I use **PowerShell** and **Tanium** to automate recurring checks, including a weekly report on Remote Desktop Services licensing across session hosts.
 
-[twitter]: https://x.com/IAMxAB36
-[instagram]: https://www.instagram.com/drewhowardofficial/
-[linkedin]: https://www.linkedin.com/in/drew-howard03-
+## [Azure identity labs](https://github.com/abarnes285/azure-identity-labs)
 
-<!--
-**joshmadakor1/joshmadakor1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I used Terraform to grant an Azure Function read access to one of two containers. I then requested `test.txt` from both using the same managed identity.
 
-Here are some ideas to get you started:
+![The same Azure Function successfully reads allowed/test.txt (HTTP 200) and is denied access to restricted/test.txt (HTTP 403).](assets/blob-access.svg)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**What happened when I removed the role?** Azure Storage logged a denial after 76 seconds. Four seconds later, it logged a successful read by the same identity. The authorization record named the role assignment I’d just removed.
+
+I wrote a [PowerShell monitor](https://github.com/abarnes285/azure-identity-labs/blob/main/scripts/Watch-BlobAccess.ps1) to record each attempt and used [KQL](https://github.com/abarnes285/azure-identity-labs/tree/main/queries) to compare the responses with Azure’s authorization decisions.
+
+[User permissions](https://github.com/abarnes285/azure-identity-labs/blob/main/docs/lab-1.md) · [Managed identities](https://github.com/abarnes285/azure-identity-labs/blob/main/docs/lab-2.md) · [Revocation timeline](https://github.com/abarnes285/azure-identity-labs/blob/main/docs/lab-3.md)
+
+## Networking and compute
+
+- **[Hub-and-spoke VPN](https://github.com/abarnes285/AZ-104-LABS/blob/main/Virtual%20Network%20%2B%20VPN%20Gateway/README.md)** — Connected two spokes to a hub and fixed a macOS point-to-site VPN connection by enabling OpenVPN on the Azure gateway.
+- **[Virtual machine deployment](https://github.com/abarnes285/AZ-104-LABS/blob/main/VM%20Deployment%20/README.md)** — Deployed two VMs in an availability set, configured alerts for CPU usage above 80%, and scheduled automatic shutdowns.
