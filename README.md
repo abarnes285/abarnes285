@@ -1,24 +1,23 @@
 # Drew Howard
 
-**Infrastructure Engineer** · [LinkedIn](https://www.linkedin.com/in/drew-howard03-)
+**Infrastructure Engineer** · Miami, FL · [LinkedIn](https://www.linkedin.com/in/drew-howard03-)
 
-I manage **Citrix** environments and **Hyper-V** clusters on Windows Server. I’ve rebuilt a Delivery Controller and StoreFront to restore access to published apps and used crash logs to pinpoint a faulty memory slot on a Hyper-V host.
+I manage **Hyper-V clusters** on Windows Server and lead **Citrix** support for about 10 clients. I also troubleshoot network performance, manage Microsoft 365 access and automate recurring maintenance.
 
-I use **PowerShell** and **Tanium** to automate recurring checks, including a weekly report on Remote Desktop Services licensing across session hosts.
+## What I’ve worked on in production
 
-## [Azure identity labs](https://github.com/abarnes285/azure-identity-labs)
+- **Data recovery.** I led the recovery of more than **61 TB of engineering data** from NAS snapshots. I staged the transfers with Robocopy, repaired permissions and verified that people could open their files.
+- **Virtualization.** I migrated satellite offices from VMware ESXi to Hyper-V, automated VM and virtual switch provisioning with PowerShell, and checked connectivity before retiring the old hosts.
+- **Networking.** I traced slow uploads to a firewall rate limit affecting users behind a shared address. After the approved change, I retested the transfer. It went from **2–3 minutes to under a minute**.
+- **Identity.** I designed Microsoft Entra Conditional Access policies for Exchange Online, tested them with What If and rolled them out before retiring the old rules.
+- **Automation.** I built two Tanium sensors and five packages to maintain IBM Planning Analytics and its Docker front end. When a health check reported the wrong state, I traced it to 32-bit execution and fixed it.
 
-I used Terraform to grant an Azure Function read access to one of two containers. I then requested `test.txt` from both using the same managed identity.
+## Runbooks and team support
 
-![The same Azure Function successfully reads allowed/test.txt (HTTP 200) and is denied access to restricted/test.txt (HTTP 403).](assets/blob-access.svg)
+After rebuilding a Citrix Delivery Controller and StoreFront, I documented the dependencies behind a successful app launch. On a separate issue, I wrote a certificate guide that helped the service desk restore Citrix access on Macs without escalating to engineering.
 
-**What happened when I removed the role?** Azure Storage logged a denial after 76 seconds. Four seconds later, it logged a successful read by the same identity. The authorization record named the role assignment I’d just removed.
+## Independent projects
 
-I wrote a [PowerShell monitor](https://github.com/abarnes285/azure-identity-labs/blob/main/scripts/Watch-BlobAccess.ps1) to record each attempt and used [KQL](https://github.com/abarnes285/azure-identity-labs/tree/main/queries) to compare the responses with Azure’s authorization decisions.
-
-[User permissions](https://github.com/abarnes285/azure-identity-labs/blob/main/docs/lab-1.md) · [Managed identities](https://github.com/abarnes285/azure-identity-labs/blob/main/docs/lab-2.md) · [Revocation timeline](https://github.com/abarnes285/azure-identity-labs/blob/main/docs/lab-3.md)
-
-## Networking and compute
-
-- **[Hub-and-spoke VPN](https://github.com/abarnes285/AZ-104-LABS/blob/main/Virtual%20Network%20%2B%20VPN%20Gateway/README.md)** — Connected two spokes to a hub and fixed a macOS point-to-site VPN connection by enabling OpenVPN on the Azure gateway.
-- **[Virtual machine deployment](https://github.com/abarnes285/AZ-104-LABS/blob/main/VM%20Deployment%20/README.md)** — Deployed two VMs in an availability set, configured alerts for CPU usage above 80%, and scheduled automatic shutdowns.
+- [Networking and VPN troubleshooting](https://github.com/abarnes285/AZ-104-LABS/blob/main/Virtual%20Network%20%2B%20VPN%20Gateway/README.md) · I built a hub-and-spoke network and fixed a macOS VPN connection by enabling OpenVPN on the Azure gateway.
+- [Azure identity labs](https://github.com/abarnes285/azure-identity-labs) · I used Terraform to scope access, wrote a [PowerShell monitor](https://github.com/abarnes285/azure-identity-labs/blob/main/scripts/Watch-BlobAccess.ps1) and used KQL to investigate [a successful read after role removal](https://github.com/abarnes285/azure-identity-labs/blob/main/docs/lab-3.md).
+- [Virtual machine deployment](https://github.com/abarnes285/AZ-104-LABS/blob/main/VM%20Deployment%20/README.md) · I deployed two VMs in an availability set, configured CPU alerts and scheduled automatic shutdowns.
