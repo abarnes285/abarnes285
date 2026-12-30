@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="238" viewBox="0 0 840 238" role="img" aria-labelledby="title desc">
+  <title id="title">One managed identity, two blob requests</title>
+  <desc id="desc">An Azure Function uses its system-assigned managed identity. Reading allowed/test.txt returns 200. Reading restricted/test.txt returns 403.</desc>
+  <defs>
+    <pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="10" cy="10" r="1" fill="#294055"/>
+    </pattern>
+    <g id="file" fill="none" stroke="#a5bbd2" stroke-linecap="round" stroke-linejoin="round" stroke-width="2">
+      <path d="M0 0h14l8 8v21H0z M14 0v8h8 M6 15h10 M6 21h7"/>
+    </g>
+  </defs>
+  <rect width="840" height="238" rx="14" fill="#0b1828"/>
+  <rect width="840" height="238" rx="14" fill="url(#dots)"/>
+
+  <g fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.5">
+    <path stroke="#7ac9fb" d="M278 119h39"/>
+    <path stroke="#54d7b5" d="M317 119h7q14 0 14-14V80q0-14 14-14h40m-9-8 9 8-9 8"/>
+    <path stroke="#ffb178" d="M317 119h7q14 0 14 14v25q0 14 14 14h40m-9-8 9 8-9 8"/>
+    <circle cx="317" cy="119" r="5" fill="#a6dbff" stroke="#0b1828"/>
+  </g>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <rect x="24" y="40" width="254" height="158" rx="12" fill="#112b44" stroke="#467298" stroke-width="1.5"/>
+    <g stroke="#79d4ff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none">
+      <path d="m141 62-10 10 10 10m20-20 10 10-10 10m-6-23-8 26"/>
+    </g>
+    <text x="151" y="118" fill="#f3f9ff" font-size="25" font-weight="700" text-anchor="middle">Azure Function</text>
+    <text x="151" y="149" fill="#c5d9eb" font-size="20" text-anchor="middle">System-assigned</text>
+    <text x="151" y="173" fill="#c5d9eb" font-size="20" text-anchor="middle">managed identity</text>
+
+    <rect x="406" y="24" width="410" height="84" rx="11" fill="#112236" stroke="#39536b"/>
+    <rect x="406" y="130" width="410" height="84" rx="11" fill="#112236" stroke="#39536b"/>
+    <use href="#file" x="429" y="51"/>
+    <use href="#file" x="429" y="157"/>
+    <g fill="#f3f9ff" font-size="23" font-weight="600">
+      <text x="468" y="74">allowed/test.txt</text>
+      <text x="468" y="180">restricted/test.txt</text>
+    </g>
+
+    <rect x="697" y="43" width="101" height="46" rx="9" fill="#123c3d"/>
+    <rect x="697" y="149" width="101" height="46" rx="9" fill="#402e2a"/>
+    <g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+      <path d="m712 66 6 6 12-13" stroke="#72ebc6"/>
+      <path d="m714 165 14 14m0-14-14 14" stroke="#ffb783"/>
+    </g>
+    <text x="739" y="74" fill="#72ebc6" font-size="24" font-weight="700">200</text>
+    <text x="739" y="180" fill="#ffb783" font-size="24" font-weight="700">403</text>
+  </g>
+</svg>
